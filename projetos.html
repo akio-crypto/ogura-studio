@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Projetos — Ogura Studio</title>
+<meta name="claude:search" content="Portfólio do estúdio de design gráfico Ogura Studio, de Akio Ogura. Mostra projetos de identidade visual, estampas e peças impressas e digitais, com páginas de cada case, sobre e contato. Visual editorial em fundo creme, com selo vermelho e tipografia larga e pesada.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+JP:wght@700;900&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem("ogura-theme-v2");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-ogura",t)}catch(e){}</script>
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}.intro{display:grid;gap:24px;padding-block:clamp(48px,7vw,96px) 40px}.intro .display{font-size:clamp(56px,10vw,150px)}.intro .display .jp{color:var(--seal);font-size:.45em;letter-spacing:0;margin-left:.2em}</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Ogura Studio, início">
+      <span class="mini-seal" aria-hidden="true"><span>オグラ</span></span>
+      <span class="wordmark"><b>OGURA</b><span class="sub"><small>Studio</small><i lang="ja">デザイン</i></span></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="index.html">Início</a>
+      <a href="projetos.html" aria-current="page">Projetos</a>
+      <a href="clientes.html">Clientes</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="#contato">Contato</a>
+      <button class="theme-btn" type="button" id="theme-toggle" aria-label="Ativar modo escuro" title="Modo claro / escuro"><svg class="i-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><svg class="i-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+    </nav>
+  </div>
+</header>
+<style>
+#lista{grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:clamp(20px,2.4vw,32px)}
+.pc{display:flex;flex-direction:column;gap:0;background:#151413;color:#EFE8DF;border-radius:26px;overflow:hidden;box-shadow:0 30px 50px -36px rgba(20,20,20,.55)}
+.pc-cover{position:relative;aspect-ratio:4/3;overflow:hidden;background:#2A2826}
+.pc-cover img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.pc-body{position:relative;padding:0 26px 26px;display:flex;flex-direction:column;gap:8px;flex:1}
+.pc-av{width:92px;height:92px;margin-top:-46px;margin-bottom:6px;border-radius:50%;background:#151413;border:6px solid #151413;display:grid;place-items:center;overflow:hidden;flex:none}
+.pc-av i{display:block;width:62%;height:62%;-webkit-mask:var(--src) center/contain no-repeat;mask:var(--src) center/contain no-repeat}
+.pc-av img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.pc-av img[src*="icones/"]{transform:scale(1.4)}
+.pc-seal{width:38px;height:54px;border-radius:7px;background:var(--seal);display:grid;place-items:center;box-shadow:inset 0 0 0 3px var(--seal),inset 0 0 0 4.6px #EFE8DF}
+.pc-seal span{writing-mode:vertical-rl;font-family:var(--f-jp);font-weight:900;font-size:13px;line-height:1.02;color:#EFE8DF}
+.pc h2{font-family:var(--f-display);font-weight:900;font-stretch:112%;letter-spacing:-.02em;line-height:1;font-size:clamp(26px,2.4vw,32px);margin:0;text-wrap:balance}
+.pc-sub{font-size:15px;color:rgba(239,232,223,.55)}
+.pc p{margin:6px 0 0;font-size:16px;line-height:1.45;color:rgba(239,232,223,.9)}
+.pc-stats{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:6px;font-size:15px;color:rgba(239,232,223,.55)}
+.pc-stats b{color:#EFE8DF;font-weight:700}
+.pc-btn{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;border-radius:99px;background:#EFE8DF;color:#141414;text-decoration:none;font-weight:700;font-size:16px;transition:background .2s,color .2s}
+.pc-stats+.pc-btn{margin-top:max(18px,auto)}
+.pc-btn:hover{background:var(--seal);color:#FBF6EF}
+.pc-body>.pc-btn{margin-top:18px}
+.pc-body>p{flex:1}
+.ph{width:100%;height:100%;display:grid;place-items:center;color:#EFE8DF;font-family:var(--f-display);font-weight:900;font-stretch:112%;font-size:clamp(28px,3vw,40px);letter-spacing:-.02em;text-align:center;padding:20px}
+.ph-logo{display:block;width:62%;height:40%;background:#EFE8DF;-webkit-mask:var(--src) center/contain no-repeat;mask:var(--src) center/contain no-repeat}
+.pc-links{margin-top:18px;display:grid;gap:8px}
+.pc-links-t{font-size:14px;color:rgba(239,232,223,.55)}
+.pc-links a{display:flex;justify-content:space-between;align-items:center;min-height:46px;padding:0 18px;border-radius:99px;background:#EFE8DF;color:#141414;text-decoration:none;font-weight:700;font-size:15px;transition:background .2s,color .2s}
+.pc-links a:hover{background:var(--seal);color:#FBF6EF}
+.pc.fav{box-shadow:0 0 0 3px var(--seal),0 30px 50px -36px rgba(20,20,20,.55)}
+.pc-seal-fav{position:absolute;top:16px;right:16px;z-index:1;width:46px;height:56px;border-radius:8px;background:var(--seal);display:grid;place-items:center;box-shadow:inset 0 0 0 3px var(--seal),inset 0 0 0 4.8px #EFE8DF,0 8px 18px -8px rgba(20,20,20,.55)}
+.pc-seal-fav span{writing-mode:vertical-rl;font-family:var(--f-jp);font-weight:900;font-size:25px;line-height:1;color:#EFE8DF}
+.pc-ini{font-family:var(--f-display);font-weight:900;font-stretch:112%;font-size:24px;color:#EFE8DF}
+</style>
+<main>
+<section class="intro">
+  <div class="wrap" style="display:grid;gap:28px">
+    <span class="label">Portfólio</span>
+    <h1 class="display">Projetos</h1>
+    <div class="chips" role="group" aria-label="Filtrar projetos">
+      <button class="chip" type="button" id="f-todos" data-f="todos" aria-pressed="true">Todos</button>
+      <button class="chip" type="button" id="f-identidade" data-f="identidade" aria-pressed="false">Identidade visual</button>
+      <button class="chip" type="button" id="f-estampa" data-f="estampa" aria-pressed="false">Estampa</button>
+      <button class="chip" type="button" id="f-midia" data-f="midia" aria-pressed="false">Mídia on/off</button>
+    </div>
+  </div>
+</section>
+<section class="rule" style="padding-top:48px">
+  <div class="wrap">
+    <div class="grid-proj" id="lista">
+      <article class="card pc fav" data-cat="identidade midia">
+        <div class="pc-cover"><span class="pc-seal-fav" role="img" aria-label="Projeto em destaque"><span lang="ja">秀</span></span><img src="img/galeria/friori.webp" alt="Mascote da Friori com produtos e caminhão da marca" loading="lazy"></div>
+        <div class="pc-body">
+          <span class="pc-av"><img src="img/icones/friori.webp" alt=""></span>
+          <h2>Friori</h2>
+          <span class="pc-sub">Identidade visual · Mascote · Mídia on e off</span>
+          <p>Projeto de identidade visual, mascote e peças de mídia on e off.</p>
+          <a class="pc-btn" href="https://www.behance.net/gallery/260030137/Friori-Alimentos-Branding" target="_blank" rel="noopener">Ver projeto <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </article>
+      <article class="card pc fav" data-cat="identidade">
+        <div class="pc-cover"><span class="pc-seal-fav" role="img" aria-label="Projeto em destaque"><span lang="ja">秀</span></span><img src="img/galeria/igreja.webp" alt="Logo dourado da Igreja na Mesa com Cristo sobre verde" loading="lazy"></div>
+        <div class="pc-body">
+          <span class="pc-av"><img src="img/icones/igreja.webp" alt=""></span>
+          <h2>Igreja na Mesa com Cristo</h2>
+          <span class="pc-sub">Identidade visual · 2026</span>
+          <p>Identidade para uma igreja que tem a mesa como símbolo central: presença, conversa e transformação.</p>
+          <div class="pc-stats"><span><b>Illustrator</b> Ferramenta</span><span><b>Igreja</b> Setor</span></div>
+          <a class="pc-btn" href="https://www.behance.net/gallery/233070779/Branding-Igreja-na-Mesa-com-Cristo" target="_blank" rel="noopener">Ver projeto <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </article>
+      <article class="card pc fav" data-cat="midia">
+        <div class="pc-cover"><span class="pc-seal-fav" role="img" aria-label="Projeto em destaque"><span lang="ja">秀</span></span><img src="img/galeria/flynow.webp" alt="Cartazes da campanha de mídia off da academia Flynow Higher" loading="lazy"></div>
+        <div class="pc-body">
+          <span class="pc-av"><img src="img/icones/flynow.webp" alt=""></span>
+          <h2>Flynow Higher</h2>
+          <span class="pc-sub">Mídia off</span>
+          <p>Campanha de mídia off para a chegada da academia Flynow Higher ao Patteo Urupema.</p>
+          <div class="pc-stats"><span><b>Mídia off</b> Categoria</span></div>
+          <a class="pc-btn" href="https://www.behance.net/gallery/260083271/Midia-OFF-Flynow-Higher" target="_blank" rel="noopener">Ver projeto <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </article>
+      <article class="card pc" data-cat="identidade">
+        <div class="pc-cover"><img src="img/galeria/instrutek.webp" alt="Logo da Instrutek sobre azul-marinho" loading="lazy"></div>
+        <div class="pc-body">
+          <span class="pc-av"><i style="--src:url(img/instrutek/simbolo.png);background:#EFE8DF"></i></span>
+          <h2>Instrutek</h2>
+          <span class="pc-sub">Identidade visual · 2026</span>
+          <p>Nova identidade para uma empresa de termopares e aquecimento industrial, com um símbolo que nasce do funcionamento do sensor.</p>
+          <div class="pc-stats"><span><b>Illustrator</b> Ferramenta</span><span><b>Indústria</b> Setor</span></div>
+          <a class="pc-btn" href="https://www.behance.net/ogurastudio" target="_blank" rel="noopener">Ver projeto <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </article>
+      <article class="card pc" data-cat="identidade">
+        <div class="pc-cover"><img src="img/galeria/vagner.webp" alt="Capacete de obra com o logo da Vagner Junior Engenharia" loading="lazy"></div>
+        <div class="pc-body">
+          <span class="pc-av"><img src="img/icones/vagner.webp" alt=""></span>
+          <h2>Vagner Junior</h2>
+          <span class="pc-sub">Identidade visual · 2026</span>
+          <p>Identidade para uma empresa de engenharia de vistorias, laudos, reformas e projetos, construída sobre segurança e precisão.</p>
+          <div class="pc-stats"><span><b>Illustrator</b> Ferramenta</span><span><b>Engenharia</b> Setor</span></div>
+          <a class="pc-btn" href="https://www.behance.net/gallery/241106143/Vagner-Junior-Engenharia-Branding" target="_blank" rel="noopener">Ver projeto <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </article>
+      <article class="card pc" data-cat="estampa">
+        <div class="pc-cover"><img src="img/galeria/verso1.webp" alt="Logotipo Verso 1 sobre preto" loading="lazy"></div>
+        <div class="pc-body">
+          <span class="pc-av"><img src="img/icones/verso1.webp" alt=""></span>
+          <h2>Verso 1</h2>
+          <span class="pc-sub">Estampa</span>
+          <p>Série de estampas com versículos: Efésios 6:11, Ezequiel 47 e João 8:32.</p>
+          <div class="pc-stats"><span><b>Estampa</b> Categoria</span></div>
+          <div class="pc-links"><span class="pc-links-t">Ver no Instagram</span><a href="https://www.instagram.com/share/D7Nee93y_" target="_blank" rel="noopener">Efésios 6:11 <span aria-hidden="true">↗</span></a><a href="https://www.instagram.com/share/Gf1b6lxxu" target="_blank" rel="noopener">Ezequiel 47 <span aria-hidden="true">↗</span></a><a href="https://www.instagram.com/share/FMuw3uWg_" target="_blank" rel="noopener">João 8:32 <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+      <article class="card pc" data-cat="identidade">
+        <div class="pc-cover"><img src="img/galeria/raizes.webp" alt="Arte da Jornada Raízes 2026 com muda e raízes" loading="lazy"></div>
+        <div class="pc-body">
+          <span class="pc-av"><img src="img/icones/igreja.webp" alt=""></span>
+          <h2>Raízes</h2>
+          <span class="pc-sub">Identidade visual</span>
+          <p>Projeto de identidade visual.</p>
+          <a class="pc-btn" href="https://www.instagram.com/p/DY12Rfvjo5g/" target="_blank" rel="noopener">Ver no Instagram <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </article>
+      <article class="card pc" data-cat="identidade">
+        <div class="pc-cover"><img src="img/galeria/fe-e-milagres.webp" alt="Arte da Jornada Fé e Milagres com vitrais dourados" loading="lazy"></div>
+        <div class="pc-body">
+          <span class="pc-av"><img src="img/icones/igreja.webp" alt=""></span>
+          <h2>Fé e Milagres</h2>
+          <span class="pc-sub">Identidade visual</span>
+          <p>Projeto de identidade visual.</p>
+          <a class="pc-btn" href="https://www.instagram.com/p/DbYjzZvDmSS/" target="_blank" rel="noopener">Ver no Instagram <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </article>
+    </div>
+    <p class="label" id="vazio" hidden style="padding-block:40px">Nenhum projeto nesta categoria ainda.</p>
+  </div>
+</section>
+</main>
+<footer class="foot" id="contato">
+  <div class="wrap">
+    <div class="row">
+      <p class="big">Vamos<br>conversar?</p>
+      <div class="links">
+        <span>E-mail</span><a href="mailto:akiooguradois@gmail.com">akiooguradois@gmail.com</a>
+        <span>WhatsApp</span><a href="https://wa.me/5511977092575?text=Ol%C3%A1%21%20Conheci%20o%20Ogura%20Studio%20pelo%20site%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener">(11) 97709-2575</a>
+        <span>Instagram</span><a href="https://www.instagram.com/_akioogura_/" target="_blank" rel="noopener">@_akioogura_</a>
+        <span>Behance</span><a href="https://www.behance.net/ogurastudio" target="_blank" rel="noopener">behance.net/ogurastudio</a>
+      </div>
+    </div>
+    <div class="base"><span>Ogura Studio — オグラ・スタジオ</span><span>Design gráfico · Estampas · Mídia on/off</span><span>© 2026</span></div>
+  </div>
+</footer>
+<a class="wa" href="https://wa.me/5511977092575?text=Ol%C3%A1%21%20Conheci%20o%20Ogura%20Studio%20pelo%20site%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8L4 20Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 9.2c0 3 2.6 5.6 5.6 5.6l1-1.3-1.8-1-.9.7a4 4 0 0 1-2.2-2.2l.7-.9-1-1.8L9 9.2Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
+<script src="site.js"></script>
+<script>
+(function () {
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#lista .card');
+  var vazio = document.getElementById('vazio');
+  chips.forEach(function (c) {
+    c.addEventListener('click', function () {
+      var f = c.dataset.f, n = 0;
+      chips.forEach(function (o) { o.setAttribute('aria-pressed', o === c ? 'true' : 'false'); });
+      cards.forEach(function (k) {
+        var show = f === 'todos' || (k.dataset.cat || '').split(' ').indexOf(f) > -1;
+        k.hidden = !show; if (show) n++;
+      });
+      vazio.hidden = n > 0;
+    });
+  });
+})();
+</script>
+
+
+</body>
+</html>
