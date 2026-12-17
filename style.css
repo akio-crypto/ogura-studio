@@ -202,3 +202,13 @@ section { padding-block: clamp(56px, 8vw, 112px); }
 .foot .links span { margin-top: 6px; }
 
 @media (max-width: 480px) { .nav { gap: 12px; } .nav a { font-size: 14px; } .theme-btn { width: 40px; height: 40px; } }
+
+/* ===== Ajustes mobile ===== */
+@media (max-width: 600px) {
+  /* filtros em uma linha, deslizando para o lado */
+  .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: -16px; padding-inline: 16px; scroll-padding-inline: 16px; }
+  .chips::-webkit-scrollbar { display: none; }
+  .chips .chip { flex: none; }
+  /* botão do WhatsApp um pouco menor para não cobrir o texto */
+  .wa { width: 50px; height: 50px; right: 14px; bottom: calc(14px + env(safe-area-inset-bottom, 0px)); }
+}
